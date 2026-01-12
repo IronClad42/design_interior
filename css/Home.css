@@ -1,0 +1,54 @@
+.fourBox {
+  height: 470px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+
+.fourBox .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  z-index: 1;
+}
+
+.fourBox .box-title {
+  position: relative;
+  z-index: 2;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .fourBox {
+    height: 400px;
+  }
+
+  .fourBox .box-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .fourBox {
+    height: 300px;
+  }
+
+  .fourBox .box-title {
+    font-size: 1.25rem;
+  }
+}

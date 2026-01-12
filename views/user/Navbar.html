@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Havenly Clone Animated</title>
+  <link rel="stylesheet" href="/css/navbar.css">
+
+  <script src="/js/navbar.js"></script>
+</head>
+<body>
+  <!-- Top Banner -->
+  <div class="top-banner">
+    SAVE 40% ON EXPERT INTERIOR DESIGN SERVICES. USE CODE: <span>MIDSUMMER25</span>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="logo">HAVENLY</div>
+    <ul>
+      <li>HOW IT WORKS</li>
+      <li>BLOG</li>
+      <li>PORTFOLIO</li>
+      <li>GIFT CARDS</li>
+      <li>SHOP</li>
+    </ul>
+    <div class="buttons">
+      <button>LOGIN</button>
+      <button class="get-started">GET STARTED</button>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <div class="hero">
+    <div class="slider">
+      <div class="slide active" style="background-image: url('https://images.havenly.com/unsafe/1620x/filters:quality(90)/https://static.havenly.com/home/hero_2025_desktop.png');"></div>
+      <div class="slide" style="background-image: url('https://havenly.com/blog/wp-content/uploads/2025/05/kyliefitts_havenly_january2025_denverchalet_027-1.jpg');"></div>
+      <div class="slide" style="background-image: url('https://images.prismic.io/havenly-cms/ZkZwWiol0Zci9OSI_warmtransitionalhero.png?auto=compress%2Cformat&rect=0%2C349%2C1024%2C488&w=2884&h=1374&dpr=1');"></div>
+    </div>
+    <div class="hero-text">
+      <small>THE #1 INTERIOR DESIGN SERVICE</small>
+      <h1>Designing your dream home just became a reality.</h1>
+      <button>GET STARTED</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<script>
+  window.addEventListener("scroll", function() {
+    const nav = document.querySelector("nav");
+    if (window.scrollY > 50) {
+      nav.classList.add("show");
+    } else {
+      nav.classList.remove("show");
+    }
+  });
+</script>
+
+
+
